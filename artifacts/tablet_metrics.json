@@ -1,0 +1,33 @@
+{
+  "dataset": "compvis-77d8e034-clean-v1",
+  "segments": 56,
+  "proposals": 3844,
+  "annotations": 3198,
+  "matched": 2765,
+  "matched_known": 2761,
+  "known": 3194,
+  "iou_threshold": 0.5,
+  "results": [
+    {
+      "model": "compvis",
+      "matched_accuracy": 0.8029699384281057,
+      "matched_macro_recall_rare": 0.6527655359933137,
+      "end_to_end_recall": 0.6941139636819036,
+      "expert_accuracy": null
+    },
+    {
+      "model": "cnn",
+      "matched_accuracy": 0.3792104310032597,
+      "matched_macro_recall_rare": 0.15104555484347257,
+      "end_to_end_recall": 0.32780212899185973,
+      "expert_accuracy": 0.38862730894603403
+    },
+    {
+      "model": "svm",
+      "matched_accuracy": 0.28250633828323074,
+      "matched_macro_recall_rare": 0.051106832300685565,
+      "end_to_end_recall": 0.24420788979336255,
+      "expert_accuracy": 0.29771821803694315
+    }
+  ]
+}
